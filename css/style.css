@@ -1,0 +1,79 @@
+:root {
+    --rojo-davivienda: #ED1C24;
+    --gris-fondo: #f0f2f5;
+    --gris-oscuro: #333333;
+}
+
+body {
+    background-color: var(--gris-fondo);
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+/* Colores personalizados para Davivienda */
+.text-davivienda {
+    color: var(--rojo-davivienda) !important;
+}
+
+.bg-davivienda {
+    background-color: var(--rojo-davivienda) !important;
+}
+
+/* Título de la App en la Navbar */
+.navbar-brand span {
+    color: white;
+    font-weight: 300;
+    /* Un toque más fino */
+}
+
+/* Botón principal estilo Davivienda */
+.btn-davivienda {
+    background-color: var(--rojo-davivienda);
+    color: white;
+    border: none;
+    transition: all 0.2s ease-in-out;
+}
+
+.btn-davivienda:hover {
+    background-color: #c4161b;
+    color: white;
+    transform: translateY(-2px);
+    /* Efecto de levitación */
+}
+
+/* Estilos para los inputs focuseados */
+.form-control:focus {
+    border-color: var(--rojo-davivienda);
+    box-shadow: 0 0 0 0.25rem rgba(237, 28, 36, 0.15);
+}
+
+/* Asegurar que los input groups se vean bien */
+.input-group-text {
+    border-right: none;
+}
+
+.input-group .form-control {
+    border-left: none;
+}
+
+.border-bottom-red {
+    border-bottom: 4px solid #ED1C24 !important;
+}
+
+.text-gris-oscuro {
+    color: #4D4D4D;
+}
+
+/* Si quieres que el fondo de la página siga siendo gris clarito */
+body {
+    background-color: #f8f9fa;
+}
+
+.text-davivienda {
+    color: #ED1C24 !important;
+    /* Rojo oficial de la casita */
+}
+
+.navbar {
+    border-bottom: 4px solid #ED1C24;
+    /* Esa línea roja abajo es el sello de la marca */
+}

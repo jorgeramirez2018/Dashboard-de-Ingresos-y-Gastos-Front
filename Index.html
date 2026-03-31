@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Davivienda - Dashboard de Ingresos y Gastos</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm border-bottom-red">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="#">
+                <img src="https://i.pinimg.com/736x/df/83/5e/df835e3b8c7bed555700bfcc29e66bcb.jpg" alt="Logo"
+                    width="140">
+                <span class="h5 mb-0 fw-bold border-start border-2 ps-3 ms-3 text-davivienda">
+                        Dashboard de Ingresos y Gastos
+                </span>
+            </a>
+        </div>
+    </nav>
+
+    <div class="container d-flex justify-content-center align-items-center" style="min-height: calc(100vh - 70px);">
+        <div class="card shadow-lg border-0" style="width: 420px; border-radius: 15px;">
+            <div class="card-header text-center py-4 bg-white"
+                style="border-radius: 15px 15px 0 0; border-bottom: 2px solid #ED1C24;">
+                <i class="bi bi-person-circle text-davivienda" style="font-size: 3rem;"></i>
+            </div>
+            <div class="card-body p-4">
+                <h4 class="text-center mb-4 fw-bold text-gris-oscuro" id="formTitle">Iniciar Sesión</h4>
+
+                <form id="authForm">
+                    <div id="registerFields" class="d-none">
+                        <div class="mb-3">
+                            <label class="form-label fw-bold">Nombre Completo</label>
+                            <div class="input-group">
+                                <span class="input-group-text bg-white"><i
+                                        class="bi bi-person text-davivienda"></i></span>
+                                <input type="text" id="name" class="form-control" placeholder="Ej: Jorge Ramirez">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label fw-bold">Correo Electrónico</label>
+                        <div class="input-group">
+                            <span class="input-group-text bg-white"><i
+                                    class="bi bi-envelope text-davivienda"></i></span>
+                            <input type="email" id="email" class="form-control" placeholder="usuario@davivienda.com"
+                                required>
+                        </div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label fw-bold">Contraseña</label>
+                        <div class="input-group">
+                            <span class="input-group-text bg-white"><i class="bi bi-lock text-davivienda"></i></span>
+                            <input type="password" id="password" class="form-control" placeholder="******" required
+                                minlength="6">
+                        </div>
+                        <div class="form-text text-muted small">Mínimo 6 caracteres (seguridad DTO).</div>
+                    </div>
+
+                    <button type="submit" class="btn btn-davivienda w-100 py-2 mt-3 fw-bold shadow-sm">
+                        <i class="bi bi-door-open"></i> Continuar
+                    </button>
+                </form>
+
+                <div class="text-center mt-3">
+                    <a href="#" id="toggleLink" class="text-decoration-none small text-davivienda fw-bold">
+                        ¿No tienes cuenta? Regístrate aquí
+                    </a>
+                </div>
+            </div>
+            <div class="card-footer text-center text-muted small bg-light" style="border-radius: 0 0 15px 15px;">
+                © 2023 Davivienda S.A. - Prueba Técnica
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/app.js"></script>
+</body>
+
+</html>
